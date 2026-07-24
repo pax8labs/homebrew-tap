@@ -11,7 +11,6 @@ class Pax8 < Formula
   url "https://registry.npmjs.org/@pax8/cli/-/cli-0.2.0.tgz"
   sha256 "944eaa0c585d54ddbee8641e0b653a7886de97c81a7176166ce5e474ab62b2ca"
   license "Apache-2.0"
-  version "0.2.0"
 
   depends_on "node"
 
